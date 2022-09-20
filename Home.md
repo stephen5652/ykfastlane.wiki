@@ -158,7 +158,7 @@ iOS证书管理有多种方案：
 
 - TF打包
 
-    由于TF打包一定是app store包，随意此指令没有 -e 参数，无法指定包类型
+    由于TF打包一定是app store包，所以此指令没有 -e 参数，无法指定包类型
     - 打包指令帮助：
       ```shell
       ykfastlane archive tf --help
