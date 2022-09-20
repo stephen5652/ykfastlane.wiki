@@ -24,11 +24,11 @@ ykfastlane init --help
     配置：
   - 配置fastlane脚本的远程仓库
   
-    此套fastlane脚本是配套脚本；考虑到github的访问问题，可将原始仓库代码迁移到gitlab仓库[^1]。[【原始仓库地址】](https://github.com/stephen5652/ykfastlane_scrip.git)
+    此套fastlane脚本是配套脚本；考虑到github的访问问题，可将原始仓库代码迁移到gitlab仓库。[【原始仓库地址】](https://github.com/stephen5652/ykfastlane_scrip.git)
   
   - 配置通知机器人
   
-    任务失败时候的，通过企业微信机器人通知开发者[^2]。[【企业微信机器人配置】](https://developer.work.weixin.qq.com/document/path/91770)
+    任务失败时候的，通过企业微信机器人通知开发者。[【企业微信机器人配置】](https://developer.work.weixin.qq.com/document/path/91770)
   
   用例：
     ```shell
@@ -169,7 +169,7 @@ iOS证书管理有多种方案：
       通用支持两种打包方式， 通过 -x 参数来指定 .xcworkspace 的路径
       > 此处需要特别说明 -u -p 参数 </br>
       -u 开发者的Apple ID </br>
-      -p 开发者Apple ID的App专属密钥[^3]。[【传送门】](https://appleid.apple.com/account/manage)
+      -p 开发者Apple ID的App专属密钥。[【传送门】](https://appleid.apple.com/account/manage)
 
       指令范例：
       ```shell
@@ -180,9 +180,3 @@ iOS证书管理有多种方案：
 ## License
 
 The gem is available as open source under the terms of the [MIT License](https://opensource.org/licenses/MIT).
-
-[^1]:fastlane脚本原始仓库地址: https://github.com/stephen5652/ykfastlane_scrip.git
-
-[^2]:企业微信机器人配置网址: https://developer.work.weixin.qq.com/document/path/91770
-
-[^3]: 配置App专属密钥的网址: https://appleid.apple.com/account/manage
