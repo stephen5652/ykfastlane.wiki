@@ -2,14 +2,6 @@
 
 iOS 通用打包工具的终端门户工具
 
-- [Ykfastlane](#ykfastlane)
-  - [Installation](#installation)
-  - [Usage](#usage)
-    - [基础配置](#基础配置)
-    - [证书管理](#证书管理)
-    - [打包](#打包)
-  - [License](#license)
-
 ## Installation
 
 Install it on your mac as:
